@@ -1,6 +1,6 @@
 <!-- Make a masterhead -->
 <h1 align="center">Hi 👋, I'm Martin Wong</h1>
-<h4 align="center">Computer Science Student | Software Engineer | Tutor </h4>
+<h4 align="center">Computer Science Student | Software Engineer</h4>
 <div align="center">
   <img src="assets/doraemon_sleep.gif" width="300">
 </div>
